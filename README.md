@@ -18,7 +18,7 @@
 ## 它不做什么
 
 - **不碰 `globalThis.fetch`**（v2 的教训见下），因此不影响 bili 的模型请求接管与自动折叠。
-- 不改 `billion-context`、`DS Bot`、DSH 的任何文件；不注册 provider、不写配置，只追加自己的日志。
+- 不改 `billion-context`、`DS Bot`、DSH 的任何文件；不注册 provider、不写配置，只追加自己的日志文件。
 - 没有定时器；唯一的网络请求就是本机代理的工具调用。
 
 ## 安装（profile: desktop）
