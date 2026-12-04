@@ -1,0 +1,43 @@
+{
+  "name": "dsh-bili-sid-bridge",
+  "version": "0.1.0",
+  "description": "修 billion-context × DS Bot 的 ACP 工具 404：DS Bot 在 llm/stream 把 sessionId 改成 h:session:<sha256>，bili 工具仍按原始 session- 查账本。本插件用 cordis tools/execute 拦截 ACP 工具，先按哈希调本机代理、404 回退原始 id；不碰 fetch，不改三方文件。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "author": "qiuyunhui666-sketch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qiuyunhui666-sketch/dsh-bili-sid-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qiuyunhui666-sketch/dsh-bili-sid-bridge/issues"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "billion-context"
+  ],
+  "scripts": {
+    "check": "node --check lib/index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

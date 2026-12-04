@@ -1,0 +1,5 @@
+# 把 bili-sid-bridge 挂进宿主。
+# 备注：修 billion-context × DS Bot 的 ACP 工具 404：DS Bot 在 llm/stream 把 sessionId 改成 h:session:<sha256>，bili 工具仍按原始 session- 查账本。本插件用 cordis tools/execute 拦截 ACP 工具，先按哈希调本机代理、404 回退原始 id；不碰 fetch，不改三方文件。
+- insert:
+    - id: bili-sid-bridge
+      name: dsh-bili-sid-bridge
